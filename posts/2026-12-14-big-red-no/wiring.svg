@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="650" viewBox="0 0 740 650" role="img">
+<title>Wiring diagram: D1 mini, MAX98357A amp, speaker, arcade button with its built-in light, and AA battery pack</title>
+<style>
+  text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #2C2C2A; }
+  .t { font-size: 14px; }
+  .th { font-size: 14px; font-weight: 600; }
+  .ts { font-size: 12px; fill: #5F5E5A; }
+  .w { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+<rect width="740" height="650" fill="#FFFFFF"/>
+
+<path class="w" d="M200 158 H360" stroke="#378ADD"/>
+<path class="w" d="M200 310 H360" stroke="#639922"/>
+<path class="w" d="M200 130 H345 V60 H690 V348 H500" stroke="#7F77DD"/>
+<path class="w" d="M340 196 H360" stroke="#EF9F27"/>
+<path class="w" d="M340 234 H360" stroke="#EF9F27"/>
+<path class="w" d="M76 205 H110" stroke="#D85A30"/>
+<path class="w" d="M76 225 H110" stroke="#888780"/>
+
+<path class="w" d="M250 292 V303 A7 7 0 0 1 250 317 V420" stroke="#D4537E"/>
+<path class="w" d="M310 292 V303 A7 7 0 0 1 310 317 V450" stroke="#D4537E"/>
+<path class="w" d="M360 348 H317 A7 7 0 0 0 303 348 H280 V420 H250" stroke="#2C2C2A"/>
+<path class="w" d="M180 350 V420 H250" stroke="#2C2C2A"/>
+<path class="w" d="M250 420 V443 A7 7 0 0 1 250 457 V560" stroke="#2C2C2A"/>
+<path class="w" d="M360 386 H330 V450 H310" stroke="#E24B4A"/>
+<path class="w" d="M140 350 V450 H310" stroke="#E24B4A"/>
+<path class="w" d="M310 450 V470" stroke="#E24B4A"/>
+<path class="w" d="M310 492 V560" stroke="#E24B4A"/>
+<circle cx="310" cy="470" r="3" fill="#E24B4A"/>
+<circle cx="310" cy="492" r="3" fill="#E24B4A"/>
+<path class="w" d="M310 492 L324 474" stroke="#E24B4A" stroke-dasharray="4 3"/>
+<text class="ts" x="332" y="487">optional on/off switch</text>
+<circle cx="250" cy="420" r="7" fill="#2C2C2A"/>
+<circle cx="310" cy="450" r="7" fill="#E24B4A"/>
+
+<rect x="360" y="76" width="140" height="344" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text class="ts" x="372" y="124">TX</text>
+<text class="th" x="372" y="163">RX</text>
+<text class="th" x="372" y="201">5</text>
+<text class="th" x="372" y="239">4</text>
+<text class="ts" x="372" y="277">0</text>
+<text class="th" x="372" y="315">2</text>
+<text class="th" x="372" y="353">GND</text>
+<text class="th" x="372" y="391">VBUS</text>
+<text class="ts" x="488" y="124" text-anchor="end">RST</text>
+<text class="ts" x="488" y="162" text-anchor="end">A0</text>
+<text class="ts" x="488" y="200" text-anchor="end">16</text>
+<text class="ts" x="488" y="238" text-anchor="end">14</text>
+<text class="ts" x="488" y="276" text-anchor="end">12</text>
+<text class="ts" x="488" y="314" text-anchor="end">13</text>
+<text class="th" x="488" y="353" text-anchor="end">15</text>
+<text class="ts" x="488" y="390" text-anchor="end">3V3</text>
+<text class="th" x="430" y="440" text-anchor="middle">D1 mini</text>
+<text class="ts" x="430" y="458" text-anchor="middle">labels as on the back</text>
+<text class="ts" x="512" y="390" style="fill:#A32D2D">never the battery</text>
+
+<rect x="110" y="100" width="90" height="250" rx="6" fill="#F1EFE8" stroke="#5F5E5A"/>
+<text class="th" x="155" y="214" text-anchor="middle">Amp</text>
+<text class="ts" x="155" y="232" text-anchor="middle">MAX98357A</text>
+<text class="ts" x="192" y="134" text-anchor="end">BCLK</text>
+<text class="ts" x="192" y="162" text-anchor="end">DIN</text>
+<text class="ts" x="192" y="314" text-anchor="end">LRC</text>
+<text class="ts" x="140" y="340" text-anchor="middle">VIN</text>
+<text class="ts" x="180" y="340" text-anchor="middle">GND</text>
+
+<rect x="20" y="187" width="56" height="56" rx="6" fill="#F1EFE8" stroke="#5F5E5A"/>
+<circle cx="48" cy="215" r="17" fill="none" stroke="#888780" stroke-width="1.5"/>
+<circle cx="48" cy="215" r="6" fill="none" stroke="#888780" stroke-width="1.5"/>
+<text class="ts" x="48" y="262" text-anchor="middle">Speaker</text>
+
+<rect x="226" y="172" width="114" height="120" rx="6" fill="#FCEBEB" stroke="#A32D2D"/>
+<text class="th" x="236" y="190" style="fill:#791F1F">Arcade button</text>
+<circle cx="258" cy="230" r="21" fill="#E24B4A" stroke="#A32D2D" stroke-width="2"/>
+<circle cx="258" cy="230" r="12" fill="none" stroke="#F09595" stroke-width="1.5"/>
+<text class="ts" x="333" y="200" text-anchor="end">COM</text>
+<text class="ts" x="333" y="238" text-anchor="end">NO</text>
+<text class="ts" x="250" y="282" text-anchor="middle">light −</text>
+<text class="ts" x="310" y="282" text-anchor="middle">+</text>
+
+<text class="ts" x="242" y="554" text-anchor="end">−</text>
+<text class="ts" x="318" y="556">+</text>
+<rect x="180" y="560" width="200" height="60" rx="6" fill="#FAEEDA" stroke="#854F0B"/>
+<text class="th" x="280" y="586" text-anchor="middle" style="fill:#633806">Battery pack</text>
+<text class="ts" x="280" y="606" text-anchor="middle" style="fill:#854F0B">3 × AA, about 4.5 V</text>
+
+<line x1="450" y1="520" x2="474" y2="520" stroke="#E24B4A" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="480" y="524">+ power</text>
+<line x1="450" y1="544" x2="474" y2="544" stroke="#2C2C2A" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="480" y="548">− ground</text>
+<line x1="450" y1="568" x2="474" y2="568" stroke="#378ADD" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="480" y="572">DIN to RX</text>
+<line x1="450" y1="592" x2="474" y2="592" stroke="#639922" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="480" y="596">LRC to 2</text>
+<line x1="450" y1="616" x2="474" y2="616" stroke="#7F77DD" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="480" y="620">BCLK to 15</text>
+<line x1="590" y1="520" x2="614" y2="520" stroke="#EF9F27" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="620" y="524">Button to 5, 4</text>
+<line x1="590" y1="544" x2="614" y2="544" stroke="#D4537E" stroke-width="3" stroke-linecap="round"/>
+<text class="ts" x="620" y="548">Light to splices</text>
+<circle cx="602" cy="568" r="6" fill="#2C2C2A"/>
+<text class="ts" x="620" y="572">Splice</text>
+<path class="w" d="M590 592 H596 A6 6 0 0 1 608 592 H614" stroke="#2C2C2A"/>
+<text class="ts" x="620" y="596">Not joined</text>
+</svg>
