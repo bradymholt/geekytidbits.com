@@ -6,7 +6,7 @@ A friend of my son Austin's at school got a big red button for his birthday that
 
 <img src="button.jpg" alt="The finished button, glowing red in its black 3D-printed case" width="320">
 
-Every press plays a random sound.  It starts out saying "no" in a dozen different ways (Darth Vader, Mario, Ace Ventura, and a lot more), all hand-picked by Austin.  Along the way we added a couple of extra modes, including a hidden "yes" mode.
+Every press plays a random sound.  It starts out saying "no" in a dozen different ways (Darth Vader, Mario, Ace Ventura, and a lot more).  Austin picked every sound, helped with the soldering, and came up with a secret "yes" mode.
 
 Here it is in action:
 
@@ -37,7 +37,7 @@ Quick taps on the button switch between modes:
 | 3 | Nothing |
 | 4 | Switches to yes mode |
 
-No mode has 12 different "no" sounds, fun mode has 9 meme sounds (the FBI, the "huh" cat, a sad trombone, Roblox "oof"), and yes mode has just a couple "yes" sounds.  A short chime of rising or falling beeps tells you which mode you just switched to, and it never plays the same sound twice in a row.
+No mode has 12 different "no" sounds, fun mode has 9 meme sounds (the FBI, the "huh" cat, a sad trombone, Roblox "oof"), and yes mode has just a couple "yes" sounds.  The secret four-tap yes mode was Austin's idea.  A short chime of rising or falling beeps tells you which mode you just switched to, and it never plays the same sound twice in a row.
 
 Three taps intentionally do nothing.  When you're excitedly mashing a big red button, it's easy to tap one too many times when you meant two, or one too few when you meant four, and it's better to do nothing than to land in the wrong mode.
 
