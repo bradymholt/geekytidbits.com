@@ -22,6 +22,8 @@ The parts are pretty simple:
 - A 3 × AA battery holder and a small toggle switch to turn it on and off
 - A 3D-printed case from [Thingiverse](https://www.thingiverse.com/thing:2831058)
 
+I wanted to put everything in a plain black rectangular box, but Austin wanted to keep it circular and already had a design in mind.  He won that one, and it looks a lot better for it.
+
 ![Wiring diagram](wiring.svg)
 
 The button's light is wired straight to the battery so it glows whenever the power is on.  The D1 mini only has one GND pin, so the code holds pin 5 LOW and uses it as a ground for the button.  WiFi isn't needed at all, so the code turns the radio off, which makes the batteries last a lot longer.
