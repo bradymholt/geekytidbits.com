@@ -2,7 +2,7 @@
 title: "Big Red No: A Button That Says No (and Sometimes Yes)"
 ---
 
-A friend of my son Austin's at school got a big red button for his birthday that says "no" in a bunch of funny ways.  Austin thought it was hilarious, and then immediately decided he needed to make a better one with funnier "no" sounds so he could one-up his friend.  They're good buddies but also pretty competitive with each other.  So that became our weekend project: [Big Red No](https://github.com/bradymholt/big-red-no).
+A friend of my son Austin's at school got a big red button for his birthday that says "no" in a bunch of funny ways.  Austin thought it was funny, and then decided he needed to make a better one with funnier "no" sounds so he could one-up his friend.  They're good buddies but also pretty competitive with each other.  So that became our weekend project: [Big Red No](https://github.com/bradymholt/big-red-no).
 
 <img src="button.jpg" alt="The finished button, glowing red in its black 3D-printed case" width="320">
 
