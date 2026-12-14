@@ -22,7 +22,7 @@ The parts are pretty simple:
 - A 3 × AA battery holder and a small toggle switch to turn it on and off
 - A 3D-printed case from [Thingiverse](https://www.thingiverse.com/thing:2831058)
 
-I wanted to put everything in a plain black rectangular box, but Austin wanted to keep it circular and already had a design in mind.  He won that one, and it looks a lot better for it.
+I wanted to put everything in a plain black rectangular box, but Austin wanted to keep it circular and already had a design in mind, so we went with his.
 
 ![Wiring diagram](wiring.svg)
 
@@ -39,14 +39,14 @@ Quick taps on the button switch between modes:
 | 3 | Nothing |
 | 4 | Switches to yes mode |
 
-No mode has 12 different "no" sounds, fun mode has 9 meme sounds (the FBI, the "huh" cat, a sad trombone, Roblox "oof"), and yes mode has just a couple "yes" sounds.  The secret four-tap yes mode was Austin's idea.  A short chime of rising or falling beeps tells you which mode you just switched to, and it never plays the same sound twice in a row.
+No mode has 12 different "no" sounds, fun mode has 9 meme sounds (the FBI, the "huh" cat, a sad trombone, Roblox "oof"), and yes mode has just a couple "yes" sounds.  A few quick beeps tell you which mode you switched to, and it never plays the same sound twice in a row.
 
-Three taps intentionally do nothing.  When you're excitedly mashing a big red button, it's easy to tap one too many times when you meant two, or one too few when you meant four, and it's better to do nothing than to land in the wrong mode.
+Three taps do nothing on purpose, so a sloppy double or quadruple tap doesn't put you in the wrong mode.
 
 ## Fitting the sounds
 
-There's no SD card, so all of the sounds are baked right into the program.  The D1 mini only has room for about 47 seconds of audio, so a small Python script takes care of squeezing them in.  It uses ffmpeg to trim the silence from the start of each clip, even out the loudness so nothing is way louder than anything else, and store each one as 8-bit [mu-law](https://en.wikipedia.org/wiki/%CE%9C-law_algorithm) at 16 kHz.  Mu-law packs each sample into a single byte, the way old telephone systems did, which works out to about 16 KB per second of sound.  The script writes everything out to a header file the Arduino sketch includes, and it stops with an error if the sounds won't fit.
+There's no SD card, so the sounds are stored in the program itself, and the D1 mini only has room for about 47 seconds of audio.  A small Python script uses ffmpeg to trim the silence off the front of each clip, even out the volume, and convert it to 8-bit [mu-law](https://en.wikipedia.org/wiki/%CE%9C-law_algorithm) at 16 kHz.  Mu-law is what old phone systems used to fit each sample in one byte, so it comes out to about 16 KB per second.  The script writes the clips to a header file that the Arduino sketch includes, and errors out if they won't fit.
 
 ## Build your own
 
-The code, the full parts list with links, the wiring details, and the instructions for adding your own sounds are all on [GitHub](https://github.com/bradymholt/big-red-no).
+If you want to build one, the code, parts list, and wiring details are on [GitHub](https://github.com/bradymholt/big-red-no).
