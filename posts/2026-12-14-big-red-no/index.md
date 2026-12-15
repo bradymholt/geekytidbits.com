@@ -8,6 +8,8 @@ A friend of my son Austin's at school got a big red button for his birthday that
 
 Every press plays a random sound.  It starts out saying "no" in a dozen different ways (Darth Vader, Mario, Ace Ventura, and a lot more).  Austin picked every sound, helped with the soldering, and came up with a secret "yes" mode.
 
+<img src="austin-building.jpg" alt="Austin connecting jumper wires to the D1 mini at the desk, with the battery holder and arcade button next to him" width="320">
+
 Here it is in action:
 
 <iframe width="315" height="560" src="https://www.youtube.com/embed/KX3SjuxZwEo" frameborder="0" allowfullscreen></iframe>
