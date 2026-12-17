@@ -2,9 +2,11 @@
 title: "Bullpen: A Self-Hosted Dashboard for Claude Code Agents"
 ---
 
-I use [Claude Code](https://claude.com/product/claude-code) all day in a terminal or the desktop app, where I'm sitting there watching it work. But a lot of the jobs I wanted to hand off weren't like that. Reviewing a pull request when it's opened, triaging dependency updates every Monday, watching a status page and reporting when it changes. Those need an agent that runs on its own, on a schedule or when something happens, and somewhere I can check in on what it did.
+Back in September I was at [Rails World 2026](https://rubyonrails.org/world) in Austin. While I was there, I was learning about all the different ways people were using AI for various things.
 
-So I built [Bullpen](https://github.com/bradymholt/bullpen), with Claude Code (using Opus) doing most of the typing. It's a self-hosted dashboard for a roster of Claude Code agents. You define an agent once, then run it by hand, on a cron, when a URL changes, or from a webhook, and watch it work live.
+That got me thinking it would be really helpful to have an agent dashboard. A place where I could keep a bunch of agents organized and trigger each one however made sense for it: on a schedule, from a webhook coming in, or manually. Basically, agents with all sorts of flexibility in how they run, either on demand or continuously, and one spot to see what they did.
+
+So I built it. [Bullpen](https://github.com/bradymholt/bullpen) is a self-hosted dashboard for a roster of [Claude Code](https://claude.com/product/claude-code) agents, built with Claude Code (using Opus) doing most of the typing. You define an agent once, then run it by hand, on a cron, when a URL changes, or from a webhook, and watch it work live.
 
 ![Bullpen dashboard with a space's agents, recent runs, and what needs attention](dashboard.png)
 
