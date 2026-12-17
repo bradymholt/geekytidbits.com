@@ -6,7 +6,7 @@ Back in September I was at [Rails World 2026](https://rubyonrails.org/world) in 
 
 That got me thinking it would be really helpful to have an agent dashboard. A place where I could keep a bunch of agents organized and trigger each one however made sense for it: on a schedule, from a webhook coming in, or manually. Basically, agents with all sorts of flexibility in how they run, either on demand or continuously, and one spot to see what they did.
 
-So I built it. [Bullpen](https://github.com/bradymholt/bullpen) is a self-hosted dashboard for a roster of [Claude Code](https://claude.com/product/claude-code) agents, built with Claude Code (using Opus) doing most of the typing. You define an agent once, then run it by hand, on a cron, when a URL changes, or from a webhook, and watch it work live.
+So I built it. [Bullpen](https://github.com/bradymholt/bullpen) is a self-hosted dashboard for a roster of [Claude Code](https://claude.com/product/claude-code) agents. You define an agent once, then run it by hand, on a cron, when a URL changes, or from a webhook, and watch it work live.
 
 ![Bullpen dashboard with a space's agents, recent runs, and what needs attention](dashboard.png)
 
