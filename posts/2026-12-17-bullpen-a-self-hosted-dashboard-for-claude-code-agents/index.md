@@ -36,7 +36,7 @@ Each agent has one trigger:
 - **Poll:** fetch a URL on a cron and only run when the response changes. You can narrow it to a path in the JSON, like `data.status`, so fields that change on every request don't set it off. This one needs nothing to reach Bullpen from the outside.
 - **Webhook:** run when something calls the agent's URL.
 
-Webhooks were the most fun to get right. Bullpen verifies each sender the way that sender actually signs its requests: GitHub, Slack, Asana, GroupMe, Telegram, or a plain token. You can filter which deliveries actually start a run, like only `pull_request` events, or only when a field in the body matches. There's also a **delay** with a **merge key**, so a burst of deliveries about the same pull request turns into one run instead of five. Every delivery is logged, including the ones that were dropped and why, and a **Test fire** button sends a correctly signed request so you can try it without waiting on the real sender.
+Webhooks were the trickiest to get right. Bullpen verifies each sender the way that sender actually signs its requests: GitHub, Slack, Asana, GroupMe, Telegram, or a plain token. You can filter which deliveries actually start a run, like only `pull_request` events, or only when a field in the body matches. There's also a **delay** with a **merge key**, so a burst of deliveries about the same pull request turns into one run instead of five. Every delivery is logged, including the ones that were dropped and why, and a **Test fire** button sends a correctly signed request so you can try it without waiting on the real sender.
 
 ![The agent editor's webhook trigger settings](agent-editor.png)
 
